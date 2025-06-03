@@ -13,8 +13,7 @@ Automatically creates the destination directory if it doesn't exist.
 
 📄 PowerShell Script: backup.ps1
 powershell
-Copy
-Edit
+----------------------------------------------------------------------------------
 # CONFIGURATION
 $source = "D:\Users\username"
 $destination = "E:\Users\username"
@@ -37,33 +36,35 @@ robocopy $source $destination /E /Z /R:3 /W:5 /V /LOG+:$logFile @excludeArgs
 
 # Logging end time
 Add-Content -Path $logFile -Value "=== Backup completed at $(Get-Date) ==="
+
+---------------------------------------------------------------------------------------------------------
+
 🛠️ How to Run the Script
 Save the script as backup.ps1 in a user-friendly directory (e.g., Desktop).
 
 Open PowerShell and navigate to the script folder:
 
 powershell
-Copy
-Edit
+
 cd $env:USERPROFILE\Desktop
 (Optional) Unblock the script:
 
 powershell
-Copy
-Edit
+
 Unblock-File .\backup.ps1
 Temporarily allow script execution:
 
 powershell
-Copy
-Edit
+
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
 Run the script:
 
 powershell
-Copy
-Edit
+
 .\backup.ps1
+
+
 🚧 Common Errors & Fixes
 Script not found: Make sure you are in the correct directory where backup.ps1 is located.
 
