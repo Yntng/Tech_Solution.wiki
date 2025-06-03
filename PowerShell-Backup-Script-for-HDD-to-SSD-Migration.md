@@ -13,6 +13,7 @@ Automatically creates the destination directory if it doesn't exist.
 
 📄 PowerShell Script: backup.ps1
 powershell
+<div>
 ----------------------------------------------------------------------------------
 # CONFIGURATION
 $source = "D:\Users\username"
@@ -46,24 +47,24 @@ Open PowerShell and navigate to the script folder:
 
 powershell
 
-cd $env:USERPROFILE\Desktop
+**cd $env:USERPROFILE\Desktop**
 (Optional) Unblock the script:
 
 powershell
 
-Unblock-File .\backup.ps1
+**Unblock-File .\backup.ps1**
 Temporarily allow script execution:
 
 powershell
 
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+**Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass**
 
 Run the script:
 
 powershell
 
-.\backup.ps1
-
+**.\backup.ps1**
+````
 
 🚧 Common Errors & Fixes
 Script not found: Make sure you are in the correct directory where backup.ps1 is located.
