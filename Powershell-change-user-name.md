@@ -1,0 +1,1 @@
+Rename-LocalUser -Name "Administrator" -NewName "AdminSecure"
